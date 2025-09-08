@@ -13,7 +13,7 @@ how to use its API, what you can configure, and how it works in general.
   - Applying default payloads and configuration.
   - Emitting global signals for notification lifecycle.
 
-You can call its methods from anywhere in your project.
+You can call its methods from anywhere in your project, as long as NotificationEngine is running (AFTER autoloads have loaded).
 
 ---
 
