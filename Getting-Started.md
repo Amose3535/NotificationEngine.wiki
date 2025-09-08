@@ -65,3 +65,7 @@ Furthermore you can use Paylods to set default Payloads, hence it's handy (once 
 The repository includes a **Demo Scene** to help you experiment:
 - Enter title, body, icon, actions, theme, sounds, etc.
 - Press **Submit** to spawn a new notification loaded with what you set up in the scene
+---
+
+## ✅Next Steps:
+- [Payload Instructions](./)
