@@ -68,4 +68,4 @@ The repository includes a **Demo Scene** to help you experiment:
 ---
 
 ## ✅Next Steps:
-- [Payload Instructions](./)
+- [Payload Instructions](./Payload-Instructions)
